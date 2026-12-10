@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Configure Tailwind dark mode via class in tailwind.config.js */
