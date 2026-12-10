@@ -1,0 +1,15 @@
+[project]
+name = "multi-tool-ai-agent"
+version = "0.1.0"
+description = "Multi-agent AI system with search, math/code, and workspace tools built on Google ADK"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "google-adk>=2.0.0",
+    "pydantic>=2.9.0",
+    "pytest>=8.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
